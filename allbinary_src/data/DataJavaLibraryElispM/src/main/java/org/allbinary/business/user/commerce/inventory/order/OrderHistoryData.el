@@ -1,0 +1,317 @@
+;;; -*- lexical-binding: t; -*-
+;;;;
+;;;; AllBinary Open License Version 1
+;;;; Copyright (c) 2011 AllBinary
+;;;; 
+;;;; By agreeing to this license you and any business entity you represent are
+;;;; legally bound to the AllBinary Open License Version 1 legal agreement.
+;;;; 
+;;;; You may obtain the AllBinary Open License Version 1 legal agreement from
+;;;; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;;; 
+;;;; Created By: Travis Berthelot
+;;;;  
+;;;; Generated Code Do Not Modify
+;;;; package org.allbinary.business.user.commerce.inventory.order
+
+(defclass OrderHistoryData (JObject)
+  ())
+
+(defvar OrderHistoryData.jcell_MAXIDLEN :jnone)
+(defun OrderHistoryData.jstatic_MAXIDLEN ()
+  (when (eq OrderHistoryData.jcell_MAXIDLEN :jnone) (setq OrderHistoryData.jcell_MAXIDLEN 0) (setq OrderHistoryData.jcell_MAXIDLEN 19))
+  OrderHistoryData.jcell_MAXIDLEN)
+(defun OrderHistoryData.jset_MAXIDLEN (value) (setq OrderHistoryData.jcell_MAXIDLEN value))
+(gv-define-simple-setter OrderHistoryData.jstatic_MAXIDLEN OrderHistoryData.jset_MAXIDLEN)
+
+(defvar OrderHistoryData.jcell_DATEDELTA :jnone)
+(defun OrderHistoryData.jstatic_DATEDELTA ()
+  (when (eq OrderHistoryData.jcell_DATEDELTA :jnone) (setq OrderHistoryData.jcell_DATEDELTA nil) (setq OrderHistoryData.jcell_DATEDELTA "DATE_DELTA"))
+  OrderHistoryData.jcell_DATEDELTA)
+(defun OrderHistoryData.jset_DATEDELTA (value) (setq OrderHistoryData.jcell_DATEDELTA value))
+(gv-define-simple-setter OrderHistoryData.jstatic_DATEDELTA OrderHistoryData.jset_DATEDELTA)
+
+(defvar OrderHistoryData.jcell_DATETYPE :jnone)
+(defun OrderHistoryData.jstatic_DATETYPE ()
+  (when (eq OrderHistoryData.jcell_DATETYPE :jnone) (setq OrderHistoryData.jcell_DATETYPE nil) (setq OrderHistoryData.jcell_DATETYPE "DATE_TYPE"))
+  OrderHistoryData.jcell_DATETYPE)
+(defun OrderHistoryData.jset_DATETYPE (value) (setq OrderHistoryData.jcell_DATETYPE value))
+(gv-define-simple-setter OrderHistoryData.jstatic_DATETYPE OrderHistoryData.jset_DATETYPE)
+
+(defvar OrderHistoryData.jcell_TYPELONG :jnone)
+(defun OrderHistoryData.jstatic_TYPELONG ()
+  (when (eq OrderHistoryData.jcell_TYPELONG :jnone) (setq OrderHistoryData.jcell_TYPELONG nil) (setq OrderHistoryData.jcell_TYPELONG "TYPE_LONG"))
+  OrderHistoryData.jcell_TYPELONG)
+(defun OrderHistoryData.jset_TYPELONG (value) (setq OrderHistoryData.jcell_TYPELONG value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TYPELONG OrderHistoryData.jset_TYPELONG)
+
+(defvar OrderHistoryData.jcell_TYPECAESAR :jnone)
+(defun OrderHistoryData.jstatic_TYPECAESAR ()
+  (when (eq OrderHistoryData.jcell_TYPECAESAR :jnone) (setq OrderHistoryData.jcell_TYPECAESAR nil) (setq OrderHistoryData.jcell_TYPECAESAR "TYPE_CAESAR"))
+  OrderHistoryData.jcell_TYPECAESAR)
+(defun OrderHistoryData.jset_TYPECAESAR (value) (setq OrderHistoryData.jcell_TYPECAESAR value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TYPECAESAR OrderHistoryData.jset_TYPECAESAR)
+
+(defvar OrderHistoryData.jcell_TODATE :jnone)
+(defun OrderHistoryData.jstatic_TODATE ()
+  (when (eq OrderHistoryData.jcell_TODATE :jnone) (setq OrderHistoryData.jcell_TODATE nil) (setq OrderHistoryData.jcell_TODATE "TO_DATE"))
+  OrderHistoryData.jcell_TODATE)
+(defun OrderHistoryData.jset_TODATE (value) (setq OrderHistoryData.jcell_TODATE value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TODATE OrderHistoryData.jset_TODATE)
+
+(defvar OrderHistoryData.jcell_FROMHOUR :jnone)
+(defun OrderHistoryData.jstatic_FROMHOUR ()
+  (when (eq OrderHistoryData.jcell_FROMHOUR :jnone) (setq OrderHistoryData.jcell_FROMHOUR nil) (setq OrderHistoryData.jcell_FROMHOUR "FROM_HOUR"))
+  OrderHistoryData.jcell_FROMHOUR)
+(defun OrderHistoryData.jset_FROMHOUR (value) (setq OrderHistoryData.jcell_FROMHOUR value))
+(gv-define-simple-setter OrderHistoryData.jstatic_FROMHOUR OrderHistoryData.jset_FROMHOUR)
+
+(defvar OrderHistoryData.jcell_FROMDAY :jnone)
+(defun OrderHistoryData.jstatic_FROMDAY ()
+  (when (eq OrderHistoryData.jcell_FROMDAY :jnone) (setq OrderHistoryData.jcell_FROMDAY nil) (setq OrderHistoryData.jcell_FROMDAY "FROM_DAY"))
+  OrderHistoryData.jcell_FROMDAY)
+(defun OrderHistoryData.jset_FROMDAY (value) (setq OrderHistoryData.jcell_FROMDAY value))
+(gv-define-simple-setter OrderHistoryData.jstatic_FROMDAY OrderHistoryData.jset_FROMDAY)
+
+(defvar OrderHistoryData.jcell_FROMMONTH :jnone)
+(defun OrderHistoryData.jstatic_FROMMONTH ()
+  (when (eq OrderHistoryData.jcell_FROMMONTH :jnone) (setq OrderHistoryData.jcell_FROMMONTH nil) (setq OrderHistoryData.jcell_FROMMONTH "FROM_MONTH"))
+  OrderHistoryData.jcell_FROMMONTH)
+(defun OrderHistoryData.jset_FROMMONTH (value) (setq OrderHistoryData.jcell_FROMMONTH value))
+(gv-define-simple-setter OrderHistoryData.jstatic_FROMMONTH OrderHistoryData.jset_FROMMONTH)
+
+(defvar OrderHistoryData.jcell_FROMYEAR :jnone)
+(defun OrderHistoryData.jstatic_FROMYEAR ()
+  (when (eq OrderHistoryData.jcell_FROMYEAR :jnone) (setq OrderHistoryData.jcell_FROMYEAR nil) (setq OrderHistoryData.jcell_FROMYEAR "FROM_YEAR"))
+  OrderHistoryData.jcell_FROMYEAR)
+(defun OrderHistoryData.jset_FROMYEAR (value) (setq OrderHistoryData.jcell_FROMYEAR value))
+(gv-define-simple-setter OrderHistoryData.jstatic_FROMYEAR OrderHistoryData.jset_FROMYEAR)
+
+(defvar OrderHistoryData.jcell_TOHOUR :jnone)
+(defun OrderHistoryData.jstatic_TOHOUR ()
+  (when (eq OrderHistoryData.jcell_TOHOUR :jnone) (setq OrderHistoryData.jcell_TOHOUR nil) (setq OrderHistoryData.jcell_TOHOUR "TO_HOUR"))
+  OrderHistoryData.jcell_TOHOUR)
+(defun OrderHistoryData.jset_TOHOUR (value) (setq OrderHistoryData.jcell_TOHOUR value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TOHOUR OrderHistoryData.jset_TOHOUR)
+
+(defvar OrderHistoryData.jcell_TODAY :jnone)
+(defun OrderHistoryData.jstatic_TODAY ()
+  (when (eq OrderHistoryData.jcell_TODAY :jnone) (setq OrderHistoryData.jcell_TODAY nil) (setq OrderHistoryData.jcell_TODAY "TO_DAY"))
+  OrderHistoryData.jcell_TODAY)
+(defun OrderHistoryData.jset_TODAY (value) (setq OrderHistoryData.jcell_TODAY value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TODAY OrderHistoryData.jset_TODAY)
+
+(defvar OrderHistoryData.jcell_TOMONTH :jnone)
+(defun OrderHistoryData.jstatic_TOMONTH ()
+  (when (eq OrderHistoryData.jcell_TOMONTH :jnone) (setq OrderHistoryData.jcell_TOMONTH nil) (setq OrderHistoryData.jcell_TOMONTH "TO_MONTH"))
+  OrderHistoryData.jcell_TOMONTH)
+(defun OrderHistoryData.jset_TOMONTH (value) (setq OrderHistoryData.jcell_TOMONTH value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TOMONTH OrderHistoryData.jset_TOMONTH)
+
+(defvar OrderHistoryData.jcell_TOYEAR :jnone)
+(defun OrderHistoryData.jstatic_TOYEAR ()
+  (when (eq OrderHistoryData.jcell_TOYEAR :jnone) (setq OrderHistoryData.jcell_TOYEAR nil) (setq OrderHistoryData.jcell_TOYEAR "TO_YEAR"))
+  OrderHistoryData.jcell_TOYEAR)
+(defun OrderHistoryData.jset_TOYEAR (value) (setq OrderHistoryData.jcell_TOYEAR value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TOYEAR OrderHistoryData.jset_TOYEAR)
+
+(defvar OrderHistoryData.jcell_ORDERHISTORY :jnone)
+(defun OrderHistoryData.jstatic_ORDERHISTORY ()
+  (when (eq OrderHistoryData.jcell_ORDERHISTORY :jnone) (setq OrderHistoryData.jcell_ORDERHISTORY nil) (setq OrderHistoryData.jcell_ORDERHISTORY "ORDERHISTORY"))
+  OrderHistoryData.jcell_ORDERHISTORY)
+(defun OrderHistoryData.jset_ORDERHISTORY (value) (setq OrderHistoryData.jcell_ORDERHISTORY value))
+(gv-define-simple-setter OrderHistoryData.jstatic_ORDERHISTORY OrderHistoryData.jset_ORDERHISTORY)
+
+(defvar OrderHistoryData.jcell_SHIPPEDDATE :jnone)
+(defun OrderHistoryData.jstatic_SHIPPEDDATE ()
+  (when (eq OrderHistoryData.jcell_SHIPPEDDATE :jnone) (setq OrderHistoryData.jcell_SHIPPEDDATE nil) (setq OrderHistoryData.jcell_SHIPPEDDATE "ORDERHISTORY_SHIPPED_DATE"))
+  OrderHistoryData.jcell_SHIPPEDDATE)
+(defun OrderHistoryData.jset_SHIPPEDDATE (value) (setq OrderHistoryData.jcell_SHIPPEDDATE value))
+(gv-define-simple-setter OrderHistoryData.jstatic_SHIPPEDDATE OrderHistoryData.jset_SHIPPEDDATE)
+
+(defvar OrderHistoryData.jcell_ORDERDATE :jnone)
+(defun OrderHistoryData.jstatic_ORDERDATE ()
+  (when (eq OrderHistoryData.jcell_ORDERDATE :jnone) (setq OrderHistoryData.jcell_ORDERDATE nil) (setq OrderHistoryData.jcell_ORDERDATE "ORDERHISTORY_ORDER_DATE"))
+  OrderHistoryData.jcell_ORDERDATE)
+(defun OrderHistoryData.jset_ORDERDATE (value) (setq OrderHistoryData.jcell_ORDERDATE value))
+(gv-define-simple-setter OrderHistoryData.jstatic_ORDERDATE OrderHistoryData.jset_ORDERDATE)
+
+(defvar OrderHistoryData.jcell_TRANSDATE :jnone)
+(defun OrderHistoryData.jstatic_TRANSDATE ()
+  (when (eq OrderHistoryData.jcell_TRANSDATE :jnone) (setq OrderHistoryData.jcell_TRANSDATE nil) (setq OrderHistoryData.jcell_TRANSDATE "ORDERHISTORY_TRANS_DATE"))
+  OrderHistoryData.jcell_TRANSDATE)
+(defun OrderHistoryData.jset_TRANSDATE (value) (setq OrderHistoryData.jcell_TRANSDATE value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TRANSDATE OrderHistoryData.jset_TRANSDATE)
+
+(defvar OrderHistoryData.jcell_CANCELDATE :jnone)
+(defun OrderHistoryData.jstatic_CANCELDATE ()
+  (when (eq OrderHistoryData.jcell_CANCELDATE :jnone) (setq OrderHistoryData.jcell_CANCELDATE nil) (setq OrderHistoryData.jcell_CANCELDATE "ORDERHISTORY_CANCEL_DATE"))
+  OrderHistoryData.jcell_CANCELDATE)
+(defun OrderHistoryData.jset_CANCELDATE (value) (setq OrderHistoryData.jcell_CANCELDATE value))
+(gv-define-simple-setter OrderHistoryData.jstatic_CANCELDATE OrderHistoryData.jset_CANCELDATE)
+
+(defvar OrderHistoryData.jcell_SHIPPEDDATEFORMATTED :jnone)
+(defun OrderHistoryData.jstatic_SHIPPEDDATEFORMATTED ()
+  (when (eq OrderHistoryData.jcell_SHIPPEDDATEFORMATTED :jnone) (setq OrderHistoryData.jcell_SHIPPEDDATEFORMATTED nil) (setq OrderHistoryData.jcell_SHIPPEDDATEFORMATTED "ORDERHISTORY_SHIPPED_DATE_FORMATTED"))
+  OrderHistoryData.jcell_SHIPPEDDATEFORMATTED)
+(defun OrderHistoryData.jset_SHIPPEDDATEFORMATTED (value) (setq OrderHistoryData.jcell_SHIPPEDDATEFORMATTED value))
+(gv-define-simple-setter OrderHistoryData.jstatic_SHIPPEDDATEFORMATTED OrderHistoryData.jset_SHIPPEDDATEFORMATTED)
+
+(defvar OrderHistoryData.jcell_ORDERDATEFORMATTED :jnone)
+(defun OrderHistoryData.jstatic_ORDERDATEFORMATTED ()
+  (when (eq OrderHistoryData.jcell_ORDERDATEFORMATTED :jnone) (setq OrderHistoryData.jcell_ORDERDATEFORMATTED nil) (setq OrderHistoryData.jcell_ORDERDATEFORMATTED "ORDERHISTORY_ORDER_DATE_FORMATTED"))
+  OrderHistoryData.jcell_ORDERDATEFORMATTED)
+(defun OrderHistoryData.jset_ORDERDATEFORMATTED (value) (setq OrderHistoryData.jcell_ORDERDATEFORMATTED value))
+(gv-define-simple-setter OrderHistoryData.jstatic_ORDERDATEFORMATTED OrderHistoryData.jset_ORDERDATEFORMATTED)
+
+(defvar OrderHistoryData.jcell_TRANSDATEFORMATTED :jnone)
+(defun OrderHistoryData.jstatic_TRANSDATEFORMATTED ()
+  (when (eq OrderHistoryData.jcell_TRANSDATEFORMATTED :jnone) (setq OrderHistoryData.jcell_TRANSDATEFORMATTED nil) (setq OrderHistoryData.jcell_TRANSDATEFORMATTED "ORDERHISTORY_TRANS_DATE_FORMATTED"))
+  OrderHistoryData.jcell_TRANSDATEFORMATTED)
+(defun OrderHistoryData.jset_TRANSDATEFORMATTED (value) (setq OrderHistoryData.jcell_TRANSDATEFORMATTED value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TRANSDATEFORMATTED OrderHistoryData.jset_TRANSDATEFORMATTED)
+
+(defvar OrderHistoryData.jcell_CANCELDATEFORMATTED :jnone)
+(defun OrderHistoryData.jstatic_CANCELDATEFORMATTED ()
+  (when (eq OrderHistoryData.jcell_CANCELDATEFORMATTED :jnone) (setq OrderHistoryData.jcell_CANCELDATEFORMATTED nil) (setq OrderHistoryData.jcell_CANCELDATEFORMATTED "ORDERHISTORY_CANCEL_DATE_FORMATTED"))
+  OrderHistoryData.jcell_CANCELDATEFORMATTED)
+(defun OrderHistoryData.jset_CANCELDATEFORMATTED (value) (setq OrderHistoryData.jcell_CANCELDATEFORMATTED value))
+(gv-define-simple-setter OrderHistoryData.jstatic_CANCELDATEFORMATTED OrderHistoryData.jset_CANCELDATEFORMATTED)
+
+(defvar OrderHistoryData.jcell_SUBTOTAL :jnone)
+(defun OrderHistoryData.jstatic_SUBTOTAL ()
+  (when (eq OrderHistoryData.jcell_SUBTOTAL :jnone) (setq OrderHistoryData.jcell_SUBTOTAL nil) (setq OrderHistoryData.jcell_SUBTOTAL "ORDERHISTORY_SUB_TOTAL"))
+  OrderHistoryData.jcell_SUBTOTAL)
+(defun OrderHistoryData.jset_SUBTOTAL (value) (setq OrderHistoryData.jcell_SUBTOTAL value))
+(gv-define-simple-setter OrderHistoryData.jstatic_SUBTOTAL OrderHistoryData.jset_SUBTOTAL)
+
+(defvar OrderHistoryData.jcell_SHIPPINGCOST :jnone)
+(defun OrderHistoryData.jstatic_SHIPPINGCOST ()
+  (when (eq OrderHistoryData.jcell_SHIPPINGCOST :jnone) (setq OrderHistoryData.jcell_SHIPPINGCOST nil) (setq OrderHistoryData.jcell_SHIPPINGCOST "ORDERHISTORY_SHIPPING_COST"))
+  OrderHistoryData.jcell_SHIPPINGCOST)
+(defun OrderHistoryData.jset_SHIPPINGCOST (value) (setq OrderHistoryData.jcell_SHIPPINGCOST value))
+(gv-define-simple-setter OrderHistoryData.jstatic_SHIPPINGCOST OrderHistoryData.jset_SHIPPINGCOST)
+
+(defvar OrderHistoryData.jcell_TAX :jnone)
+(defun OrderHistoryData.jstatic_TAX ()
+  (when (eq OrderHistoryData.jcell_TAX :jnone) (setq OrderHistoryData.jcell_TAX nil) (setq OrderHistoryData.jcell_TAX "ORDERHISTORY_TAX"))
+  OrderHistoryData.jcell_TAX)
+(defun OrderHistoryData.jset_TAX (value) (setq OrderHistoryData.jcell_TAX value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TAX OrderHistoryData.jset_TAX)
+
+(defvar OrderHistoryData.jcell_TOTAL :jnone)
+(defun OrderHistoryData.jstatic_TOTAL ()
+  (when (eq OrderHistoryData.jcell_TOTAL :jnone) (setq OrderHistoryData.jcell_TOTAL nil) (setq OrderHistoryData.jcell_TOTAL "ORDERHISTORY_TOTAL"))
+  OrderHistoryData.jcell_TOTAL)
+(defun OrderHistoryData.jset_TOTAL (value) (setq OrderHistoryData.jcell_TOTAL value))
+(gv-define-simple-setter OrderHistoryData.jstatic_TOTAL OrderHistoryData.jset_TOTAL)
+
+(defvar OrderHistoryData.jcell_CANCELINFO :jnone)
+(defun OrderHistoryData.jstatic_CANCELINFO ()
+  (when (eq OrderHistoryData.jcell_CANCELINFO :jnone) (setq OrderHistoryData.jcell_CANCELINFO nil) (setq OrderHistoryData.jcell_CANCELINFO "ORDERHISTORY_CANCEL_INFO"))
+  OrderHistoryData.jcell_CANCELINFO)
+(defun OrderHistoryData.jset_CANCELINFO (value) (setq OrderHistoryData.jcell_CANCELINFO value))
+(gv-define-simple-setter OrderHistoryData.jstatic_CANCELINFO OrderHistoryData.jset_CANCELINFO)
+
+(defvar OrderHistoryData.jcell_CANCELTYPE :jnone)
+(defun OrderHistoryData.jstatic_CANCELTYPE ()
+  (when (eq OrderHistoryData.jcell_CANCELTYPE :jnone) (setq OrderHistoryData.jcell_CANCELTYPE nil) (setq OrderHistoryData.jcell_CANCELTYPE "ORDERHISTORY_CANCEL_TYPE"))
+  OrderHistoryData.jcell_CANCELTYPE)
+(defun OrderHistoryData.jset_CANCELTYPE (value) (setq OrderHistoryData.jcell_CANCELTYPE value))
+(gv-define-simple-setter OrderHistoryData.jstatic_CANCELTYPE OrderHistoryData.jset_CANCELTYPE)
+
+(defvar OrderHistoryData.jcell_STATUS :jnone)
+(defun OrderHistoryData.jstatic_STATUS ()
+  (when (eq OrderHistoryData.jcell_STATUS :jnone) (setq OrderHistoryData.jcell_STATUS nil) (setq OrderHistoryData.jcell_STATUS "ORDERHISTORY_STATUS"))
+  OrderHistoryData.jcell_STATUS)
+(defun OrderHistoryData.jset_STATUS (value) (setq OrderHistoryData.jcell_STATUS value))
+(gv-define-simple-setter OrderHistoryData.jstatic_STATUS OrderHistoryData.jset_STATUS)
+
+(defvar OrderHistoryData.jcell_PREPROCESSINGNAME :jnone)
+(defun OrderHistoryData.jstatic_PREPROCESSINGNAME ()
+  (when (eq OrderHistoryData.jcell_PREPROCESSINGNAME :jnone) (setq OrderHistoryData.jcell_PREPROCESSINGNAME nil) (setq OrderHistoryData.jcell_PREPROCESSINGNAME "PREPROCESSING"))
+  OrderHistoryData.jcell_PREPROCESSINGNAME)
+(defun OrderHistoryData.jset_PREPROCESSINGNAME (value) (setq OrderHistoryData.jcell_PREPROCESSINGNAME value))
+(gv-define-simple-setter OrderHistoryData.jstatic_PREPROCESSINGNAME OrderHistoryData.jset_PREPROCESSINGNAME)
+
+(defvar OrderHistoryData.jcell_PROCESSINGNAME :jnone)
+(defun OrderHistoryData.jstatic_PROCESSINGNAME ()
+  (when (eq OrderHistoryData.jcell_PROCESSINGNAME :jnone) (setq OrderHistoryData.jcell_PROCESSINGNAME nil) (setq OrderHistoryData.jcell_PROCESSINGNAME "PROCESSING"))
+  OrderHistoryData.jcell_PROCESSINGNAME)
+(defun OrderHistoryData.jset_PROCESSINGNAME (value) (setq OrderHistoryData.jcell_PROCESSINGNAME value))
+(gv-define-simple-setter OrderHistoryData.jstatic_PROCESSINGNAME OrderHistoryData.jset_PROCESSINGNAME)
+
+(defvar OrderHistoryData.jcell_CANCELLEDNAME :jnone)
+(defun OrderHistoryData.jstatic_CANCELLEDNAME ()
+  (when (eq OrderHistoryData.jcell_CANCELLEDNAME :jnone) (setq OrderHistoryData.jcell_CANCELLEDNAME nil) (setq OrderHistoryData.jcell_CANCELLEDNAME "CANCELLED"))
+  OrderHistoryData.jcell_CANCELLEDNAME)
+(defun OrderHistoryData.jset_CANCELLEDNAME (value) (setq OrderHistoryData.jcell_CANCELLEDNAME value))
+(gv-define-simple-setter OrderHistoryData.jstatic_CANCELLEDNAME OrderHistoryData.jset_CANCELLEDNAME)
+
+(defvar OrderHistoryData.jcell_PARTIALLYSHIPPEDNAME :jnone)
+(defun OrderHistoryData.jstatic_PARTIALLYSHIPPEDNAME ()
+  (when (eq OrderHistoryData.jcell_PARTIALLYSHIPPEDNAME :jnone) (setq OrderHistoryData.jcell_PARTIALLYSHIPPEDNAME nil) (setq OrderHistoryData.jcell_PARTIALLYSHIPPEDNAME "PARTIALLYSHIPPED"))
+  OrderHistoryData.jcell_PARTIALLYSHIPPEDNAME)
+(defun OrderHistoryData.jset_PARTIALLYSHIPPEDNAME (value) (setq OrderHistoryData.jcell_PARTIALLYSHIPPEDNAME value))
+(gv-define-simple-setter OrderHistoryData.jstatic_PARTIALLYSHIPPEDNAME OrderHistoryData.jset_PARTIALLYSHIPPEDNAME)
+
+(defvar OrderHistoryData.jcell_SHIPPEDNAME :jnone)
+(defun OrderHistoryData.jstatic_SHIPPEDNAME ()
+  (when (eq OrderHistoryData.jcell_SHIPPEDNAME :jnone) (setq OrderHistoryData.jcell_SHIPPEDNAME nil) (setq OrderHistoryData.jcell_SHIPPEDNAME "SHIPPED"))
+  OrderHistoryData.jcell_SHIPPEDNAME)
+(defun OrderHistoryData.jset_SHIPPEDNAME (value) (setq OrderHistoryData.jcell_SHIPPEDNAME value))
+(gv-define-simple-setter OrderHistoryData.jstatic_SHIPPEDNAME OrderHistoryData.jset_SHIPPEDNAME)
+
+(defvar OrderHistoryData.jcell_PREPROCESSING :jnone)
+(defun OrderHistoryData.jstatic_PREPROCESSING ()
+  (when (eq OrderHistoryData.jcell_PREPROCESSING :jnone) (setq OrderHistoryData.jcell_PREPROCESSING nil) (setq OrderHistoryData.jcell_PREPROCESSING "Order Preprocessing"))
+  OrderHistoryData.jcell_PREPROCESSING)
+(defun OrderHistoryData.jset_PREPROCESSING (value) (setq OrderHistoryData.jcell_PREPROCESSING value))
+(gv-define-simple-setter OrderHistoryData.jstatic_PREPROCESSING OrderHistoryData.jset_PREPROCESSING)
+
+(defvar OrderHistoryData.jcell_PROCESSING :jnone)
+(defun OrderHistoryData.jstatic_PROCESSING ()
+  (when (eq OrderHistoryData.jcell_PROCESSING :jnone) (setq OrderHistoryData.jcell_PROCESSING nil) (setq OrderHistoryData.jcell_PROCESSING "Order Processing"))
+  OrderHistoryData.jcell_PROCESSING)
+(defun OrderHistoryData.jset_PROCESSING (value) (setq OrderHistoryData.jcell_PROCESSING value))
+(gv-define-simple-setter OrderHistoryData.jstatic_PROCESSING OrderHistoryData.jset_PROCESSING)
+
+(defvar OrderHistoryData.jcell_CANCELLED :jnone)
+(defun OrderHistoryData.jstatic_CANCELLED ()
+  (when (eq OrderHistoryData.jcell_CANCELLED :jnone) (setq OrderHistoryData.jcell_CANCELLED nil) (setq OrderHistoryData.jcell_CANCELLED "Order Cancelled"))
+  OrderHistoryData.jcell_CANCELLED)
+(defun OrderHistoryData.jset_CANCELLED (value) (setq OrderHistoryData.jcell_CANCELLED value))
+(gv-define-simple-setter OrderHistoryData.jstatic_CANCELLED OrderHistoryData.jset_CANCELLED)
+
+(defvar OrderHistoryData.jcell_PARTIALLYSHIPPED :jnone)
+(defun OrderHistoryData.jstatic_PARTIALLYSHIPPED ()
+  (when (eq OrderHistoryData.jcell_PARTIALLYSHIPPED :jnone) (setq OrderHistoryData.jcell_PARTIALLYSHIPPED nil) (setq OrderHistoryData.jcell_PARTIALLYSHIPPED "Order Partially Shipped"))
+  OrderHistoryData.jcell_PARTIALLYSHIPPED)
+(defun OrderHistoryData.jset_PARTIALLYSHIPPED (value) (setq OrderHistoryData.jcell_PARTIALLYSHIPPED value))
+(gv-define-simple-setter OrderHistoryData.jstatic_PARTIALLYSHIPPED OrderHistoryData.jset_PARTIALLYSHIPPED)
+
+(defvar OrderHistoryData.jcell_SHIPPED :jnone)
+(defun OrderHistoryData.jstatic_SHIPPED ()
+  (when (eq OrderHistoryData.jcell_SHIPPED :jnone) (setq OrderHistoryData.jcell_SHIPPED nil) (setq OrderHistoryData.jcell_SHIPPED "Order Shipped"))
+  OrderHistoryData.jcell_SHIPPED)
+(defun OrderHistoryData.jset_SHIPPED (value) (setq OrderHistoryData.jcell_SHIPPED value))
+(gv-define-simple-setter OrderHistoryData.jstatic_SHIPPED OrderHistoryData.jset_SHIPPED)
+
+(defvar OrderHistoryData.jcell_SETSTATUS :jnone)
+(defun OrderHistoryData.jstatic_SETSTATUS ()
+  (when (eq OrderHistoryData.jcell_SETSTATUS :jnone) (setq OrderHistoryData.jcell_SETSTATUS nil) (setq OrderHistoryData.jcell_SETSTATUS "Set Status"))
+  OrderHistoryData.jcell_SETSTATUS)
+(defun OrderHistoryData.jset_SETSTATUS (value) (setq OrderHistoryData.jcell_SETSTATUS value))
+(gv-define-simple-setter OrderHistoryData.jstatic_SETSTATUS OrderHistoryData.jset_SETSTATUS)
+
+(defun OrderHistoryData.jnew_0 ()
+  (let ((this (make-instance 'OrderHistoryData)))
+    (OrderHistoryData.jinit_0 this)
+    this))
+
+(defun OrderHistoryData.jinit_0 (this)
+  this)
+
+
+(JR.classPackage "OrderHistoryData" "org.allbinary.business.user.commerce.inventory.order")
+

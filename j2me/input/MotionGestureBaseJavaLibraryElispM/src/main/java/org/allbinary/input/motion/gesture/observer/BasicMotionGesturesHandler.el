@@ -1,0 +1,57 @@
+;;; -*- lexical-binding: t; -*-
+;;;;
+;;;; AllBinary Open License Version 1
+;;;; Copyright (c) 2011 AllBinary
+;;;; 
+;;;; By agreeing to this license you and any business entity you represent are
+;;;; legally bound to the AllBinary Open License Version 1 legal agreement.
+;;;; 
+;;;; You may obtain the AllBinary Open License Version 1 legal agreement from
+;;;; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;;; 
+;;;; Created By: Travis Berthelot
+;;;;  
+;;;; Generated Code Do Not Modify
+;;;; package org.allbinary.input.motion.gesture.observer
+
+(defclass BasicMotionGesturesHandler (BasicEventHandler)
+  ())
+
+(defvar BasicMotionGesturesHandler.jcell_SINGLETON :jnone)
+(defun BasicMotionGesturesHandler.jstatic_SINGLETON ()
+  (when (eq BasicMotionGesturesHandler.jcell_SINGLETON :jnone) (setq BasicMotionGesturesHandler.jcell_SINGLETON nil) (setq BasicMotionGesturesHandler.jcell_SINGLETON (BasicMotionGesturesHandler.jnew_0)))
+  BasicMotionGesturesHandler.jcell_SINGLETON)
+(defun BasicMotionGesturesHandler.jset_SINGLETON (value) (setq BasicMotionGesturesHandler.jcell_SINGLETON value))
+(gv-define-simple-setter BasicMotionGesturesHandler.jstatic_SINGLETON BasicMotionGesturesHandler.jset_SINGLETON)
+
+    
+(defun BasicMotionGesturesHandler.jm_getInstance_0 ()
+  (let ()
+    (cl-block jreturn
+        (cl-return-from jreturn (BasicMotionGesturesHandler.jstatic_SINGLETON)))))
+
+    
+(defun BasicMotionGesturesHandler.jnew_0 ()
+  (let ((this (make-instance 'BasicMotionGesturesHandler)))
+    (BasicMotionGesturesHandler.jinit_0 this)
+    this))
+
+(defun BasicMotionGesturesHandler.jinit_0 (this)
+  (JR.superInit "BasicEventHandler" 0 this)
+  (let ()
+    (cl-block jreturn nil))
+  this)
+
+    
+(unless (fboundp 'jm_process_2) (cl-defgeneric jm_process_2 (this p1 p2)))
+(cl-defmethod jm_process_2 ((this BasicMotionGesturesHandler) l_eventObject l_eventListenerInterface)
+  (if (or (and l_eventObject (with-no-warnings (cl-next-method-p)) (cl-find-class 'AllBinaryEventObject) (not (JR.instanceOf l_eventObject 'AllBinaryEventObject)))) (cl-call-next-method)
+  (let (l_baseMotionGestureEventListener)
+    (cl-block jreturn
+        (setf l_baseMotionGestureEventListener l_eventListenerInterface)
+        (jm_onMotionGestureEvent_1 l_baseMotionGestureEventListener l_eventObject)))))
+(JR.inheritStatics "BasicMotionGesturesHandler" "BasicEventHandler")
+
+
+(JR.classPackage "BasicMotionGesturesHandler" "org.allbinary.input.motion.gesture.observer")
+

@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMElisp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMElisp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryElispM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryElispM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryElispM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryElispM</module>
+                <module>../../games/GameScoresLocalLibraryElispM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryElispM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryElispM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryElispM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryElispM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryElispM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryElispM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryElispM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryElispM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryElispM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workelisp/j2me/media/graphics/FormJMEJavaLibraryElispM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workelisp/j2me/media/graphics/FormJSEJavaLibraryElispM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryElispM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryElispM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryElispM</module>-->
+
+        <!--
+                <module>../../../../workelisp/j2me/ScreenCaptureAndroidJavaLibraryElispM</module>
+        -->
+    </modules>
+
+</project>
+

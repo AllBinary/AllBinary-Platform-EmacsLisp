@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMElisp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMElisp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryElispM</module>
+        <module>../TempBaseJavaLibraryElispM</module>
+        
+        <module>../../allbinary_src/LogElispM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcElispM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryElispM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryElispM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryElispM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryElispM</module>
+
+        <module>../ExceptionHTMLJavaLibraryElispM</module>
+        <module>../J2MEExceptionLibraryElispM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryElispM</module>
+        <module>../J2MEUtilJavaLibraryElispM</module>
+        <module>../J2MEColorJavaLibraryElispM</module>
+        <module>../EventJ2MELibraryElispM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryElispM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryElispM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryElispM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryElispM</module>-->
+        <module>../logging/LoggingNoneElispM</module>
+        <module>../logging/LoggingJ2MEAllElispM</module>
+        <module>../logging/LoggingJ2MEExceptionElispM</module>
+        <!--<module>../logging/LoggingAndroidAllElispM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionElispM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryElispM</module>
+        
+        <module>../lib/BaseMathLibraryElispM</module>
+        <module>../lib/BasicMathLibraryElispM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryElispM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryElispM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryElispM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryElispM</module>
+        <module>../time/TimeJavaLibraryElispM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryElispM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryElispM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryElispM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryElispM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryElispM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOElispM</module>
+
+        <module>../lib/TrigBaseLibraryElispM</module>
+
+    </modules>
+
+</project>
+

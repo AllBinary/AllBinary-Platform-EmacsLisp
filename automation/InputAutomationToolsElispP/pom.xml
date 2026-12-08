@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsElisp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsElisp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryElispM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryElispM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryElispM</module>
+
+        <module>../../graphics/ColorJavaLibraryElispM</module>
+        <module>../../graphics/ImageJavaLibraryElispM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryElispM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryElispM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryElispM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryElispM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryElispM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryElispM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryElispM</module>
+        <module>../InputAutomationJavaLibraryElispM</module>
+
+        <module>../InputAutomationJavaApplicationElispM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryElispM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryElispM</module>
+    </modules>
+
+</project>
+

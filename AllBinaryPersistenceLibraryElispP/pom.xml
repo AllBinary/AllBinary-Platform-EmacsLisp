@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPElisp</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPElisp</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryElispM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryElispM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryElispM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryElispM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryElispM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryElispM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryElispM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryElispM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryElispM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryElispM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryElispM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryElispM</module>-->
+        <module>../j2me/PCResourceLibraryElispM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryElispM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryElispM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryElispM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryElispM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryElispM</module>
+        -->
+    </modules>
+
+</project>
+

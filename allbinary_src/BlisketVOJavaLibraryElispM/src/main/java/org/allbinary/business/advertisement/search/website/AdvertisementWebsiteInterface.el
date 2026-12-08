@@ -1,0 +1,35 @@
+;;; -*- lexical-binding: t; -*-
+;;;;
+;;;; AllBinary Open License Version 1
+;;;; Copyright (c) 2011 AllBinary
+;;;; 
+;;;; By agreeing to this license you and any business entity you represent are
+;;;; legally bound to the AllBinary Open License Version 1 legal agreement.
+;;;; 
+;;;; You may obtain the AllBinary Open License Version 1 legal agreement from
+;;;; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;;; 
+;;;; Created By: Travis Berthelot
+;;;;  
+;;;; Generated Code Do Not Modify
+;;;; package org.allbinary.business.advertisement.search.website
+
+(defclass AdvertisementWebsiteInterface (JObject)
+  ())
+
+(defun AdvertisementWebsiteInterface.jnew_0 ()
+  (let ((this (make-instance 'AdvertisementWebsiteInterface)))
+    (AdvertisementWebsiteInterface.jinit_0 this)
+    this))
+
+(defun AdvertisementWebsiteInterface.jinit_0 (this)
+  this)
+
+    
+(unless (fboundp 'jm_toString_0) (cl-defgeneric jm_toString_0 (this)))
+(cl-defmethod jm_toString_0 ((this AdvertisementWebsiteInterface))
+  (JR.throw (JR.newException "AbstractMethodError" "toString")))
+
+
+(JR.classPackage "AdvertisementWebsiteInterface" "org.allbinary.business.advertisement.search.website")
+

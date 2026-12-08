@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMElisp</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMElisp</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryElispM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryElispM</module>
+
+        <module>../../../physics/MovementJavaLibraryElispM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryElispM</module>
+        <module>../../games/PickupGameJavaLibraryElispM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryElispM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryElispM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryElispM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryElispM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryElispM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryElispM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryElispM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryElispM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryElispM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryElispM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryElispM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryElispM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryElispM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryElispM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryElispM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryElispM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryElispM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryElispM</module>
+        <module>../../games/CollisionLibraryElispM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryElispM</module>
+
+        <module>../../games/PickupLayerJavaLibraryElispM</module>
+
+        <module>../../games/DamageGameJavaLibraryElispM</module>
+        <module>../../games/DropJavaLibraryElispM</module>
+        <module>../../games/WeaponLayerJavaLibraryElispM</module>
+
+        <module>../../games/CombatGameJavaLibraryElispM</module>
+        <module>../../games/LifeJavaLibraryElispM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryElispM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryElispM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryElispM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryElispM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryElispM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryElispM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryElispM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryElispM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackElispP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workelisp/j2me/games/strategy/rts/RTSGameJavaLibraryElispP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryElispP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryElispM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryElispM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryElispM</module>
+
+        <module>../../input/TrackingEventJavaLibraryElispM</module>
+        <module>../../../game/behavior/BehaviorLibraryElispP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryElispP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryElispM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryElispM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryElispM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryElispM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

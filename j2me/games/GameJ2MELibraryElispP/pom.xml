@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMElisp</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMElisp</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryElispM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryElispM</module>
+        <!--
+        <module>../../../../working_thirdpartyelisp/security/BouncyCastleDESJavaLibraryElispM</module>
+        <module>../../../../working_thirdpartyelisp/communication/XmlRpc/XmlRpcJavaLibraryElispM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryElispM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryElispM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryElispM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryElispM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryElispM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryElispM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryElispM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryElispM</module>
+
+        <module>../../DebugJavaLibraryElispM</module>             
+        <module>../../ResourceLibraryElispM</module>
+        <module>../../ResourceJ2MEJavaLibraryElispM</module>
+        <!--<module>../../AndroidResourceLibraryElispM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryElispM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryElispM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryElispM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryElispM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryElispM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryElispM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryElispM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryElispM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryElispM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryElispM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryElispM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryElispM</module>
+
+        <module>../../games/GameInputLibraryElispM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryElispM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryElispM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryElispM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryElispM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryElispM</module>   
+        <module>../../games/GameConfigurationJavaLibraryElispM</module>
+
+        <module>../../games/GameIntermissionLibraryElispM</module>
+
+        <module>../../GroupLibraryElispM</module>
+
+        <module>../../input/NoSensorJavaLibraryElispM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryElispM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryElispM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryElispM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryElispM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryElispM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryElispM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryElispM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryElispM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryElispM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryElispM</module>
+        <module>../../input/MotionGestureJavaLibraryElispM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryElispM</module>
+
+        <module>../../games/GameInputPersistanceLibraryElispM</module>
+        <module>../../games/GameInputNoPersistanceLibraryElispM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryElispM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryElispM</module>
+        <module>../../input/NoGyroSensorJavaLibraryElispM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryElispM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryElispM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryElispM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryElispM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryElispM</module>
+        <module>../../media/sound/SoundJ2MELibraryElispM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryElispM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryElispM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryElispM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryElispM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryElispM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryElispM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryElispM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryElispM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryElispM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryElispM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryElispM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryElispM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryElispM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryElispM</module>
+        <module>../../games/GameResourceJavaLibraryElispM</module>
+        <module>../../games/GameSoundsJavaLibraryElispM</module>
+
+        <module>../../input/TouchInputLibraryElispP</module>
+
+        <module>../../media/MediaDataElispM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryElispM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryElispM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryElispM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryElispM</module>
+
+        <module>../../FullScreenNoneJavaLibraryElispM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryElispM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryElispM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryElispM</module>
+
+        <module>../../lib/TrigJ2MELibraryElispM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryElispM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryElispM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryElispM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryElispM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryElispM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryElispM</module>
+
+        <module>../GameNotificationJavaLibraryElispM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryElispM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryElispM</module>
+        <module>../SWTJavaLibraryElispM</module>
+        <module>../GameJ2MELibraryElispM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOElispM</module>
+        -->
+    
+    </modules>
+
+</project>
+

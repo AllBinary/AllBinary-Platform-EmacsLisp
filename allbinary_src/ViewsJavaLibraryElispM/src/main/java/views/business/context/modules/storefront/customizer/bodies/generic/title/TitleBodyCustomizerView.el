@@ -1,0 +1,82 @@
+;;; -*- lexical-binding: t; -*-
+;;;;
+;;;; AllBinary Open License Version 1
+;;;; Copyright (c) 2011 AllBinary
+;;;; 
+;;;; By agreeing to this license you and any business entity you represent are
+;;;; legally bound to the AllBinary Open License Version 1 legal agreement.
+;;;; 
+;;;; You may obtain the AllBinary Open License Version 1 legal agreement from
+;;;; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;;;; 
+;;;; Created By: Travis Berthelot
+;;;;  
+;;;; Generated Code Do Not Modify
+;;;; package views.business.context.modules.storefront.customizer.bodies.generic.title
+
+(defclass TitleBodyCustomizerView (HttpStoreComponentView)
+  ((f_logUtil :initform nil)
+   (f_titleBody :initform nil)))
+
+(JR.registerInterfaces (quote TitleBodyCustomizerView) (quote (DomNodeInterface )))
+
+(defvar TitleBodyCustomizerView.jcell_NAME :jnone)
+(defun TitleBodyCustomizerView.jstatic_NAME ()
+  (when (eq TitleBodyCustomizerView.jcell_NAME :jnone) (setq TitleBodyCustomizerView.jcell_NAME nil) (setq TitleBodyCustomizerView.jcell_NAME "None"))
+  TitleBodyCustomizerView.jcell_NAME)
+(defun TitleBodyCustomizerView.jset_NAME (value) (setq TitleBodyCustomizerView.jcell_NAME value))
+(gv-define-simple-setter TitleBodyCustomizerView.jstatic_NAME TitleBodyCustomizerView.jset_NAME)
+
+    
+(defun TitleBodyCustomizerView.jnew_1 (l_transformInfoInterface)
+  (let ((this (make-instance 'TitleBodyCustomizerView)))
+    (TitleBodyCustomizerView.jinit_1 this l_transformInfoInterface)
+    this))
+
+(defun TitleBodyCustomizerView.jinit_1 (this l_transformInfoInterface)
+  (let ()
+    (cl-block jreturn
+        (progn (JR.superInit "HttpStoreComponentView" 1 this l_transformInfoInterface)
+    (setf (slot-value this 'f_logUtil) (LogUtil.jm_getInstance_0))
+     nil)))
+  this)
+
+    
+(unless (fboundp 'jm_addDomNodeInterfaces_0) (cl-defgeneric jm_addDomNodeInterfaces_0 (this)))
+(cl-defmethod jm_addDomNodeInterfaces_0 ((this TitleBodyCustomizerView))
+  (let ()
+    (cl-block jreturn
+        (jm_addDomNodeInterface_1 this (JR.lexicalField this 'f_titleBody))
+        (jm_addDomNodeInterface_1 this this))))
+
+    
+(unless (fboundp 'jm_toXmlNode_1) (cl-defgeneric jm_toXmlNode_1 (this p1)))
+(cl-defmethod jm_toXmlNode_1 ((this TitleBodyCustomizerView) l_document)
+  (let (l_pageName)
+    (cl-block jreturn
+        (setf l_pageName (jm_getPageNameHack_2 (TransformTemplateCustomizerUtil.jm_getInstance_0) (jm_getName_0 (jm_getTransformInfoInterface_0 this)) (jm_getStoreName_0 (jm_getWeblisketSession_0 this))))
+        (if (jm_isEmpty_1 (StringValidationUtil.jm_getInstance_0) l_pageName)
+            (progn
+            (setf l_pageName (TitleBodyCustomizerView.jstatic_NAME))))
+        (cl-return-from jreturn (ModDomHelper.jm_createNameValueNodes_3 l_document (slot-value (PageData.jm_getInstance_0) 'f_NAME) l_pageName)))))
+
+    
+(unless (fboundp 'jm_view_0) (cl-defgeneric jm_view_0 (this)))
+(cl-defmethod jm_view_0 ((this TitleBodyCustomizerView))
+  (let (l_success l_result)
+    (cl-block jreturn
+        (condition-case jcaught (progn
+            (setf l_success (XmlDocumentHelper.jm_toString_1 (jm_getDoc_0 this)))
+            (setf l_result (jm_translate_1 (StoreTransformer.jnew_2 (JR.lexicalField this 'f_abeClientInformation) (jm_getTransformInfoInterface_0 this)) l_success))
+            (cl-return-from jreturn (StringEscapeUtils.jm_unescapeHtml3_1 l_result))) (error (cond
+ ((JR.catchMatches jcaught (quote (Exception ))) (let ((l_e (JR.caught jcaught)))
+            (if (jm_contains_1 (LogConfigTypes.jstatic_LOGGING) (slot-value (LogConfigTypeFactory.jm_getInstance_0) 'f_TAGHELPERERROR))
+                (progn
+                (jm_put_4 (JR.lexicalField this 'f_logUtil) (slot-value (JR.lexicalField this 'f_commonStrings) 'f_EXCEPTION) this "view()" l_e)))
+            (JR.throw l_e))) (t (signal (car jcaught) (cdr jcaught)))))))))
+(JR.inheritStatics "TitleBodyCustomizerView" "HttpStoreComponentView")
+(JR.inheritStatics "TitleBodyCustomizerView" "DomNodeInterface")
+
+
+(JR.classPackage "TitleBodyCustomizerView" "views.business.context.modules.storefront.customizer.bodies.generic.title")
+
