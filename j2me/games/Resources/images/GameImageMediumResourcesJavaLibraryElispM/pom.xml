@@ -27,7 +27,7 @@
     <properties>
         <cygwin.home>G:/cygwin64</cygwin.home>
         <planned.language>elisp</planned.language>
-        <planned.compiler>G:/c/Users/User/AppData/Local/Temp/claude/allbinary_scratch/tools/emacs-31.1_1/bin/emacs.exe</planned.compiler>
+        <planned.compiler>C:/emacs-31.1_1/bin/emacs.exe</planned.compiler>
         <planned.compiler.flags>900</planned.compiler.flags>
         <planned.runtime.directory>G:/mnt/bc/mydev/workelisp/j2me/J2SEForElispLibraryElispM/src/main/java</planned.runtime.directory>
         <planned.fail.on.error>true</planned.fail.on.error>
