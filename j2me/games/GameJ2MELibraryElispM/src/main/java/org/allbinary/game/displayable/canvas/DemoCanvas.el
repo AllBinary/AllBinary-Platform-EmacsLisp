@@ -440,6 +440,7 @@
     
 (unless (fboundp 'jm_paint_1) (cl-defgeneric jm_paint_1 (this p1)))
 (cl-defmethod jm_paint_1 ((this DemoCanvas) l_graphics)
+  (if (or (and l_graphics (with-no-warnings (cl-next-method-p)) (cl-find-class 'Graphics) (not (JR.instanceOf l_graphics 'Graphics)))) (cl-call-next-method)
   (let ()
     (cl-block jreturn
         (jm_paint_1 (JR.lexicalField this 'f_paintableInterface) l_graphics)
@@ -448,15 +449,16 @@
         (jm_paint_1 (jm_getBasicGameDemoPaintable_0 this) l_graphics)
         (jm_paint_1 (JR.lexicalField this 'f_overlayPaintable) l_graphics)
         (jm_paint_1 (JR.lexicalField this 'f_fullscreenPaintable) l_graphics)
-        (jm_paint_1 (JR.lexicalField this 'f_progressPaintable) l_graphics))))
+        (jm_paint_1 (JR.lexicalField this 'f_progressPaintable) l_graphics)))))
 
     
 (unless (fboundp 'jm_paintThreed_1) (cl-defgeneric jm_paintThreed_1 (this p1)))
 (cl-defmethod jm_paintThreed_1 ((this DemoCanvas) l_graphics)
+  (if (or (and l_graphics (with-no-warnings (cl-next-method-p)) (cl-find-class 'Graphics) (not (JR.instanceOf l_graphics 'Graphics)))) (cl-call-next-method)
   (let ()
     (cl-block jreturn
         (jm_paintThreed_1 (JR.lexicalField this 'f_paintableInterface) l_graphics)
-        (jm_paintThreedXYZ_4 (JR.lexicalField this 'f_paintedSpecialAnimationInterface) l_graphics 0 0 0))))
+        (jm_paintThreedXYZ_4 (JR.lexicalField this 'f_paintedSpecialAnimationInterface) l_graphics 0 0 0)))))
 
     
 (unless (fboundp 'jm_processGameOver_0) (cl-defgeneric jm_processGameOver_0 (this)))
@@ -554,7 +556,7 @@
   (let (l_gameCanvas)
     (cl-block jreturn
         (setf l_gameCanvas (JR.lexicalField this 'f_gameCanvas))
-        (PreLogUtil.jm_put_3 (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) "Game Thread in DemoCanvas: ") (JR.toString (JR.lexicalField this 'f_stringUtil)))) this (slot-value (JR.lexicalField this 'f_commonStrings) 'f_START))
+        (PreLogUtil.jm_put_3 (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) "Game Thread in DemoCanvas: ") (jm_toString_1 (JR.lexicalField this 'f_stringUtil) l_gameCanvas))) this (slot-value (JR.lexicalField this 'f_commonStrings) 'f_START))
         (setf (JR.lexicalField this 'f_canvasThread) (jm_getInstanceGameCanvasRunnable_1 (JR.lexicalField this 'f_threadFactoryUtil) l_gameCanvas))
         (jm_setThread_1 (JR.lexicalField this 'f_gameCanvas) (JR.lexicalField this 'f_canvasThread))
         (jm_start_1 (JR.lexicalField this 'f_threadFactoryUtil) (JR.lexicalField this 'f_canvasThread))

@@ -153,7 +153,7 @@
 (cl-defmethod jm_updateCommand_1 ((this HighScoresCanvas) l_command)
   (let (l_gameCommandsFactory l_index l_nextIndex l_highScoresArray)
     (cl-block jreturn
-        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) (slot-value (JR.lexicalField this 'f_commonStrings) 'f_START)) (JR.toString (JR.lexicalField this 'f_stringUtil)))) this (slot-value (JR.lexicalField this 'f_commonStrings) 'f_UPDATE))
+        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) (slot-value (JR.lexicalField this 'f_commonStrings) 'f_START)) (jm_toString_1 (JR.lexicalField this 'f_stringUtil) l_command))) this (slot-value (JR.lexicalField this 'f_commonStrings) 'f_UPDATE))
         (setf l_gameCommandsFactory (GameCommandsFactory.jm_getInstance_0))
         (if (jm_isHighScoreCommand_1 (JR.lexicalField this 'f_highScoreCommandsFactory) l_command)
             (progn

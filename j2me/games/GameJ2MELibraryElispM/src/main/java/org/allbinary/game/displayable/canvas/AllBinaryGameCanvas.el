@@ -810,7 +810,7 @@
 (cl-defmethod jm_setGameState_1 ((this AllBinaryGameCanvas) l_gameState)
   (let ()
     (cl-block jreturn
-        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) (slot-value (JR.lexicalField this 'f_gameStrings) 'f_GAME_STATE)) (JR.toString (JR.lexicalField this 'f_stringUtil)))) this (slot-value (JR.lexicalField this 'f_gameStrings) 'f_SET_GAME_STATE))
+        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) (slot-value (JR.lexicalField this 'f_gameStrings) 'f_GAME_STATE)) (jm_toString_1 (JR.lexicalField this 'f_stringUtil) l_gameState))) this (slot-value (JR.lexicalField this 'f_gameStrings) 'f_SET_GAME_STATE))
         (setf (JR.lexicalField this 'f_gameState) l_gameState)
         (jm_setStartTimeTNT_0 (JR.lexicalField this 'f_gameStateTimeHelper))
         (jm_updateEndGameProcessor_0 this)
@@ -1030,7 +1030,7 @@
 (cl-defmethod jm_getLoadStateHashtable_0 ((this AllBinaryGameCanvas))
   (let ()
     (cl-block jreturn
-        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) (slot-value (JR.lexicalField this 'f_commonLabels) 'f_START_LABEL)) (JR.toString (JR.lexicalField this 'f_stringUtil)))) this "getLoadStateHashtable")
+        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) (slot-value (JR.lexicalField this 'f_commonLabels) 'f_START_LABEL)) (jm_toString_1 (JR.lexicalField this 'f_stringUtil) (JR.lexicalField this 'f_hashtable)))) this "getLoadStateHashtable")
         (cl-return-from jreturn (JR.lexicalField this 'f_hashtable)))))
 
     
@@ -1038,7 +1038,7 @@
 (cl-defmethod jm_setLoadStateHashtable_1 ((this AllBinaryGameCanvas) l_hashtable)
   (let ()
     (cl-block jreturn
-        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) (slot-value (JR.lexicalField this 'f_commonLabels) 'f_START_LABEL)) (JR.toString (JR.lexicalField this 'f_stringUtil)))) this "setLoadStateHashtable")
+        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) (slot-value (JR.lexicalField this 'f_commonLabels) 'f_START_LABEL)) (jm_toString_1 (JR.lexicalField this 'f_stringUtil) l_hashtable))) this "setLoadStateHashtable")
         (setf (JR.lexicalField this 'f_hashtable) l_hashtable))))
 
     
@@ -1049,7 +1049,7 @@
         (setf l_hashtable (jm_createHashtable_0 (JR.lexicalField this 'f_stdUtil)))
         (setf l_level (jm_getCurrentLevel_0 (jm_getGameInfo_0 (JR.lexicalField this 'f_gameLayerManager))))
         (jm_put_2 l_hashtable (JR.toString (GameInfo.jstatic_LEVEL_NAME)) (JR.str l_level))
-        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) "End: ") (JR.toString (JR.lexicalField this 'f_stringUtil)))) this "getCurrentStateHashtable")
+        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) "End: ") (jm_toString_1 (JR.lexicalField this 'f_stringUtil) l_hashtable))) this "getCurrentStateHashtable")
         (cl-return-from jreturn l_hashtable))))
 
     
@@ -1062,11 +1062,12 @@
     
 (unless (fboundp 'jm_draw_1) (cl-defgeneric jm_draw_1 (this p1)))
 (cl-defmethod jm_draw_1 ((this AllBinaryGameCanvas) l_graphics)
+  (if (or (and l_graphics (with-no-warnings (cl-next-method-p)) (cl-find-class 'Graphics) (not (JR.instanceOf l_graphics 'Graphics)))) (cl-call-next-method)
   (let ()
     (cl-block jreturn
         (jm_paint_1 (JR.lexicalField this 'f_colorFillPaintable) l_graphics)
         (jm_setBasicColorP_2 (JR.lexicalField this 'f_basicSetColorUtil) l_graphics (jm_getForegroundBasicColor_0 (JR.lexicalField this 'f_gameLayerManager)))
-        (jm_paint_1 (JR.lexicalField this 'f_gameSpecificPaintable) l_graphics))))
+        (jm_paint_1 (JR.lexicalField this 'f_gameSpecificPaintable) l_graphics)))))
 
     
 (unless (fboundp 'jm_clear_1) (cl-defgeneric jm_clear_1 (this p1)))
@@ -1078,19 +1079,21 @@
     
 (unless (fboundp 'jm_paint_1) (cl-defgeneric jm_paint_1 (this p1)))
 (cl-defmethod jm_paint_1 ((this AllBinaryGameCanvas) l_graphics)
+  (if (or (and l_graphics (with-no-warnings (cl-next-method-p)) (cl-find-class 'Graphics) (not (JR.instanceOf l_graphics 'Graphics)))) (cl-call-next-method)
   (let ()
     (cl-block jreturn
         (jm_process_1 (JR.lexicalField this 'f_myFontProcessor) l_graphics)
         (jm_nextRefresh_0 (JR.lexicalField this 'f_baseGameStatistics))
         (jm_draw_1 this l_graphics)
         (jm_paint_1 (JR.lexicalField this 'f_menuPaintable) l_graphics)
-        (jm_paint_1 (JR.lexicalField this 'f_progressPaintable) l_graphics))))
+        (jm_paint_1 (JR.lexicalField this 'f_progressPaintable) l_graphics)))))
 
     
 (unless (fboundp 'jm_paintThreed_1) (cl-defgeneric jm_paintThreed_1 (this p1)))
 (cl-defmethod jm_paintThreed_1 ((this AllBinaryGameCanvas) l_graphics)
+  (if (or (and l_graphics (with-no-warnings (cl-next-method-p)) (cl-find-class 'Graphics) (not (JR.instanceOf l_graphics 'Graphics)))) (cl-call-next-method)
   (let ()
-    (cl-block jreturn nil)))
+    (cl-block jreturn nil))))
 
     
 (unless (fboundp 'jm_processEndLevelIntermissionGameState_0) (cl-defgeneric jm_processEndLevelIntermissionGameState_0 (this)))

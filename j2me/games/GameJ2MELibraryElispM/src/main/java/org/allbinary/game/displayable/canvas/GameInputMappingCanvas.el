@@ -149,9 +149,9 @@
     (cl-block jreturn
         (setf l_stringBuffer (StringMaker.jnew_0))
         (jm_append_1 l_stringBuffer "Start Passed GameKey: ")
-        (jm_append_1 l_stringBuffer (JR.toString (JR.lexicalField this 'f_stringUtil)))
+        (jm_append_1 l_stringBuffer (jm_toString_1 (JR.lexicalField this 'f_stringUtil) l_gameKey))
         (jm_append_1 l_stringBuffer " Input: ")
-        (jm_append_1 l_stringBuffer (JR.toString (JR.lexicalField this 'f_stringUtil)))
+        (jm_append_1 l_stringBuffer (jm_toString_1 (JR.lexicalField this 'f_stringUtil) l_input))
         (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 l_stringBuffer) this (slot-value (JR.lexicalField this 'f_commonStrings) 'f_PROCESS))
         (if (not (eq (JR.lexicalField this 'f_selectedGameKey) (JR.lexicalField this 'f_NONE)))
             (progn
@@ -164,7 +164,7 @@
 (cl-defmethod jm_setSelectedAction_1 ((this GameInputMappingCanvas) l_gameKey)
   (let ()
     (cl-block jreturn
-        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) "Selected GameKey: ") (JR.toString (JR.lexicalField this 'f_stringUtil)))) this "setSelectedAction")
+        (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) "Selected GameKey: ") (jm_toString_1 (JR.lexicalField this 'f_stringUtil) l_gameKey))) this "setSelectedAction")
         (setf (JR.lexicalField this 'f_selectedGameKey) l_gameKey)
         (setf (JR.lexicalField this 'f_selectedInput) (JR.lexicalField this 'f_NONE))
         (jm_update_2 (JR.lexicalField this 'f_helpPaintable) (JR.lexicalField this 'f_selectedGameKey) (JR.lexicalField this 'f_selectedInput))
@@ -177,9 +177,9 @@
     (cl-block jreturn
         (setf l_stringBuffer (StringMaker.jnew_0))
         (jm_append_1 l_stringBuffer "Start GameKey: ")
-        (jm_append_1 l_stringBuffer (JR.toString (JR.lexicalField this 'f_stringUtil)))
+        (jm_append_1 l_stringBuffer (jm_toString_1 (JR.lexicalField this 'f_stringUtil) (JR.lexicalField this 'f_selectedGameKey)))
         (jm_append_1 l_stringBuffer " Input: ")
-        (jm_append_1 l_stringBuffer (JR.toString (JR.lexicalField this 'f_stringUtil)))
+        (jm_append_1 l_stringBuffer (jm_toString_1 (JR.lexicalField this 'f_stringUtil) (JR.lexicalField this 'f_selectedInput)))
         (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 l_stringBuffer) this "gameActionCrud")
         (if (eq (JR.lexicalField this 'f_selectedInput) (JR.lexicalField this 'f_NONE))
             (progn
@@ -187,7 +187,7 @@
             (setf l_isInputAlreadyMappedToSelectedAction (jm_contains_1 l_list l_input))
             (if l_isInputAlreadyMappedToSelectedAction
                 (progn
-                (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) "Already Mapped Input: ") (JR.toString (JR.lexicalField this 'f_stringUtil)))) this "gameActionCrud")
+                (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 (jm_append_1 (jm_append_1 (StringMaker.jnew_0) "Already Mapped Input: ") (jm_toString_1 (JR.lexicalField this 'f_stringUtil) l_input))) this "gameActionCrud")
                 (setf (JR.lexicalField this 'f_selectedInput) l_input)
                 (jm_update_2 (JR.lexicalField this 'f_helpPaintable) (JR.lexicalField this 'f_selectedGameKey) (JR.lexicalField this 'f_selectedInput))
                 (jm_onChangeRepaint_1 (JR.lexicalField this 'f_repaintBehavior) this))
@@ -211,9 +211,9 @@
             (progn
             (setf l_stringBuffer (StringMaker.jnew_0))
             (jm_append_1 l_stringBuffer "Add Key Mapping : GameKey: ")
-            (jm_append_1 l_stringBuffer (JR.toString (JR.lexicalField this 'f_stringUtil)))
+            (jm_append_1 l_stringBuffer (jm_toString_1 (JR.lexicalField this 'f_stringUtil) (JR.lexicalField this 'f_selectedGameKey)))
             (jm_append_1 l_stringBuffer " Input: ")
-            (jm_append_1 l_stringBuffer (JR.toString (JR.lexicalField this 'f_stringUtil)))
+            (jm_append_1 l_stringBuffer (jm_toString_1 (JR.lexicalField this 'f_stringUtil) (JR.lexicalField this 'f_selectedInput)))
             (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 l_stringBuffer) this l_METHOD_NAME)
             (jm_add_2 (jm_getInputMapping_0 (JR.lexicalField this 'f_inputMapping)) (JR.lexicalField this 'f_selectedGameKey) l_input)
             (setf (JR.lexicalField this 'f_selectedInput) l_input)
@@ -234,9 +234,9 @@
             (setf l_stringBuffer (StringMaker.jnew_0))
             (jm_append_1 l_stringBuffer "Start GameKey: ")
             (jm_append_1 l_stringBuffer "Remove Key Mapping: GameKey: ")
-            (jm_append_1 l_stringBuffer (JR.toString (JR.lexicalField this 'f_stringUtil)))
+            (jm_append_1 l_stringBuffer (jm_toString_1 (JR.lexicalField this 'f_stringUtil) (JR.lexicalField this 'f_selectedGameKey)))
             (jm_append_1 l_stringBuffer " Input: ")
-            (jm_append_1 l_stringBuffer (JR.toString (JR.lexicalField this 'f_stringUtil)))
+            (jm_append_1 l_stringBuffer (jm_toString_1 (JR.lexicalField this 'f_stringUtil) (JR.lexicalField this 'f_selectedInput)))
             (jm_putF_3 (JR.lexicalField this 'f_logUtil) (jm_toString_0 l_stringBuffer) this l_METHOD_NAME)
             (jm_remove_2 (jm_getInputMapping_0 (JR.lexicalField this 'f_inputMapping)) (JR.lexicalField this 'f_selectedGameKey) (JR.lexicalField this 'f_selectedInput))
             (setf (JR.lexicalField this 'f_selectedInput) (JR.lexicalField this 'f_NONE))
