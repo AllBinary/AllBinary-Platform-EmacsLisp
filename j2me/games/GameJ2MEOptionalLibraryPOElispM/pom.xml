@@ -63,7 +63,7 @@
         <module>../../../../workelisp/j2me/media/graphics/FormJSEJavaLibraryElispM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryElispM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryElispM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryElispM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryElispM</module>-->
 

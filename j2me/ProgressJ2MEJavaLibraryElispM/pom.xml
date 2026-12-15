@@ -86,7 +86,7 @@
         </dependency>
         -->
 
-        <!-- Elisp: ABCustomGaugeItem of NullCustomUIPreJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: ABCustomGaugeItem of NullCustomUIPreJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryElisp</artifactId>
@@ -95,7 +95,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: AndroidUtil of J2MEForJ2MEJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: AndroidUtil of J2MEForJ2MEJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryElisp</artifactId>
@@ -104,7 +104,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: Features of GameConfigurationJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: Features of GameConfigurationJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryElisp</artifactId>
@@ -113,7 +113,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: HardwareFactory of NoHardwareJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: HardwareFactory of NoHardwareJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryElisp</artifactId>
@@ -122,7 +122,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: Memory of ApplicationStatisticsJ2MELibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: Memory of ApplicationStatisticsJ2MELibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryElisp</artifactId>
@@ -131,7 +131,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: NullThread of ThreadJ2MELibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: NullThread of ThreadJ2MELibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryElisp</artifactId>
@@ -140,7 +140,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: OperatingSystemFactory of NoSystemJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: OperatingSystemFactory of NoSystemJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryElisp</artifactId>
@@ -149,7 +149,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: TouchJ2ME of TouchJ2MENoneJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: TouchJ2ME of TouchJ2MENoneJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryElisp</artifactId>
@@ -158,7 +158,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryElisp</artifactId>
@@ -167,7 +167,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: MIDPUtil of J2MEOnlyJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: MIDPUtil of J2MEOnlyJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryElisp</artifactId>
@@ -176,7 +176,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Elisp: MultiPlayerGameFeatureFactory of TempJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Elisp check of a module requires every file of its dependencies) -->
+        <!-- Emacs Lisp: MultiPlayerGameFeatureFactory of TempJavaLibraryElisp is used by a dependency (an optional dependency of a dependency is not transitive, and the Emacs Lisp check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryElisp</artifactId>

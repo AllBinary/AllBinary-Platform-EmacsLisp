@@ -82,7 +82,7 @@
 (defun AllBinaryMediaManager.jm_createPlayer_1 (l_resource)
   (let (l_inputStream l_bufferedInputStream l_logUtil l_commonString)
     (cl-block jreturn
-        (if (JR.startsWith l_resource (Manager.jstatic_TONE_DEVICE_LOCATOR))
+        (if (and (and (not (null l_resource)) (not (null (Manager.jstatic_TONE_DEVICE_LOCATOR)))) (JR.startsWith l_resource (Manager.jstatic_TONE_DEVICE_LOCATOR)))
             (progn
             (cl-return-from jreturn (AllBinaryMediaManager.jm_createPlayerFromInputStream_2 (ByteArrayInputStream.jnew_1 (slot-value (NullUtil.jm_getInstance_0) 'f_NULL_BYTE_ARRAY)) (jm_getName_0 (slot-value (AudioContentTypeDataFactory.jm_getInstance_0) 'f_MIME_AUDIO_TONE)))))
             (if (jm_isFeature_1 (Features.jm_getInstance_0) (slot-value (GameFeatureFactory.jm_getInstance_0) 'f_SOUND))

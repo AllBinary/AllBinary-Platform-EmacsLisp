@@ -708,13 +708,20 @@
                 (jm_setRunnable_1 l_currentDisplayableFactory l_demoGameRunnable)
                 (jm_setMyCanvas_1 l_currentDisplayableFactory this))
                 (progn
-                (cl-block jbreak (while (jm_isRunning_0 this)
-                        (cl-block jcontinue
-                    (jm_run3_0 this))))
-                (jm_end_0 this)))) (error (cond
+                (jm_runCanvasLoop_0 this)))) (error (cond
  ((JR.catchMatches jcaught (quote (Exception ))) (let ((l_e (JR.caught jcaught)))
             (jm_put_4 (JR.lexicalField this 'f_logUtil) (slot-value (JR.lexicalField this 'f_commonStrings) 'f_EXCEPTION) this (slot-value (JR.lexicalField this 'f_commonStrings) 'f_RUN) l_e))) (t (signal (car jcaught) (cdr jcaught))))))
         (jm_putF_3 (JR.lexicalField this 'f_logUtil) (slot-value (JR.lexicalField this 'f_commonStrings) 'f_END_RUNNABLE) this (slot-value (JR.lexicalField this 'f_commonStrings) 'f_RUN)))))
+
+    
+(unless (fboundp 'jm_runCanvasLoop_0) (cl-defgeneric jm_runCanvasLoop_0 (this)))
+(cl-defmethod jm_runCanvasLoop_0 ((this DemoCanvas))
+  (let ()
+    (cl-block jreturn
+        (cl-block jbreak (while (jm_isRunning_0 this)
+                (cl-block jcontinue
+            (jm_run3_0 this))))
+        (jm_end_0 this))))
 
     
 (unless (fboundp 'jm_run3_0) (cl-defgeneric jm_run3_0 (this)))
